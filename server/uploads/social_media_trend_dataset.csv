@@ -1,0 +1,451 @@
+date,text,hashtag,likes,comments,shares,platform,sentiment
+2025-01-01,Technology is evolving rapidly,#Technology,211,24,65,YouTube,Positive
+2025-01-01,Innovation in technology continues to grow,#Technology,231,33,67,Instagram,Positive
+2025-01-01,An exciting game attracted many fans,#Sports,193,21,47,LinkedIn,Positive
+2025-01-01,The latest sports event is trending today,#Sports,160,10,29,Instagram,Negative
+2025-01-01,Students are discussing new learning tools,#Education,163,32,46,LinkedIn,Positive
+2025-01-01,New technology trends are changing daily life,#Technology,191,39,32,Twitter,Positive
+2025-01-01,Digital business growth continues,#Business,235,60,83,YouTube,Positive
+2025-01-01,Gamers are sharing their latest achievements,#Gaming,245,41,77,Instagram,Positive
+2025-01-01,A new movie is getting attention online,#Movies,313,20,62,Facebook,Positive
+2025-01-01,Cricket fans are excited for the upcoming match,#Cricket,336,35,133,Twitter,Positive
+2025-01-01,Amazing cricket performance by the team,#Cricket,273,33,16,YouTube,Positive
+2025-01-01,An exciting game attracted many fans,#Sports,399,45,172,Twitter,Positive
+2025-01-01,Sports fans are celebrating a great performance,#Sports,284,29,136,YouTube,Positive
+2025-01-01,Gaming updates are exciting players worldwide,#Gaming,275,34,54,LinkedIn,Positive
+2025-01-01,Cricket fans are excited for the upcoming match,#Cricket,360,85,42,LinkedIn,Positive
+2025-01-01,Students are discussing new learning tools,#Education,152,30,94,YouTube,Positive
+2025-01-01,Business trends are changing the market,#Business,165,6,51,LinkedIn,Positive
+2025-01-01,New technology trends are changing daily life,#Technology,237,3,119,YouTube,Positive
+2025-01-01,The film trailer is trending on social media,#Movies,249,38,62,YouTube,Positive
+2025-01-01,The film trailer is trending on social media,#Movies,160,21,56,Instagram,Positive
+2025-01-01,Business trends are changing the market,#Business,251,31,67,Instagram,Positive
+2025-01-01,Innovation in technology continues to grow,#Technology,271,36,112,YouTube,Positive
+2025-01-01,Sports fans are celebrating a great performance,#Sports,233,43,115,Twitter,Positive
+2025-01-01,A new game release is trending,#Gaming,183,54,56,Facebook,Positive
+2025-01-01,Sports fans are celebrating a great performance,#Sports,266,63,112,Twitter,Positive
+2025-01-01,Great cricket match today,#Cricket,338,27,25,Instagram,Positive
+2025-01-01,The film trailer is trending on social media,#Movies,285,32,88,Instagram,Positive
+2025-01-01,Movie fans are discussing the latest release,#Movies,311,76,85,LinkedIn,Positive
+2025-01-01,Business trends are changing the market,#Business,162,29,65,YouTube,Positive
+2025-01-01,Sports fans are celebrating a great performance,#Sports,272,64,92,Instagram,Positive
+2025-01-02,Technology is evolving rapidly,#Technology,227,32,66,Instagram,Positive
+2025-01-02,Amazing cricket performance by the team,#Cricket,397,92,90,LinkedIn,Positive
+2025-01-02,The latest sports event is trending today,#Sports,279,34,102,LinkedIn,Positive
+2025-01-02,Students are discussing new learning tools,#Education,192,33,48,Twitter,Positive
+2025-01-02,New AI tools are becoming popular,#AI,205,10,67,YouTube,Positive
+2025-01-02,Business trends are changing the market,#Business,183,21,58,Instagram,Positive
+2025-01-02,New technology trends are changing daily life,#Technology,249,12,99,YouTube,Positive
+2025-01-02,AI is changing the future of technology,#AI,274,72,52,Instagram,Positive
+2025-01-02,Students are discussing new learning tools,#Education,92,16,30,LinkedIn,Negative
+2025-01-02,Movie fans are discussing the latest release,#Movies,226,31,97,YouTube,Positive
+2025-01-02,Business trends are changing the market,#Business,176,35,76,Twitter,Positive
+2025-01-02,Gaming updates are exciting players worldwide,#Gaming,260,58,81,YouTube,Positive
+2025-01-02,Great cricket match today,#Cricket,313,48,104,Instagram,Positive
+2025-01-02,Online education is transforming learning,#Education,216,50,50,YouTube,Positive
+2025-01-02,Artificial intelligence innovation is growing rapidly,#AI,301,61,60,Facebook,Positive
+2025-01-02,An exciting game attracted many fans,#Sports,241,36,50,LinkedIn,Positive
+2025-01-02,Amazing cricket performance by the team,#Cricket,231,24,113,Twitter,Positive
+2025-01-02,Digital business growth continues,#Business,118,42,32,Twitter,Positive
+2025-01-02,An exciting game attracted many fans,#Sports,249,74,107,Facebook,Positive
+2025-01-02,A new movie is getting attention online,#Movies,167,15,54,Facebook,Positive
+2025-01-02,Artificial intelligence innovation is growing rapidly,#AI,243,27,38,Instagram,Positive
+2025-01-02,A new movie is getting attention online,#Movies,132,31,23,Facebook,Negative
+2025-01-02,An exciting game attracted many fans,#Sports,208,49,73,Facebook,Positive
+2025-01-02,AI is changing the future of technology,#AI,161,13,22,Facebook,Negative
+2025-01-02,Amazing cricket performance by the team,#Cricket,328,51,43,YouTube,Positive
+2025-01-02,AI is changing the future of technology,#AI,256,69,95,Instagram,Positive
+2025-01-02,New AI tools are becoming popular,#AI,190,27,64,Twitter,Positive
+2025-01-02,Gaming updates are exciting players worldwide,#Gaming,261,32,37,Facebook,Positive
+2025-01-02,Education technology is becoming more popular,#Education,168,3,47,Instagram,Positive
+2025-01-02,Online education is transforming learning,#Education,191,41,92,LinkedIn,Positive
+2025-01-03,The latest sports event is trending today,#Sports,323,77,83,LinkedIn,Positive
+2025-01-03,Sports fans are celebrating a great performance,#Sports,280,52,49,Facebook,Positive
+2025-01-03,Sports fans are celebrating a great performance,#Sports,310,51,57,Facebook,Positive
+2025-01-03,Gamers are sharing their latest achievements,#Gaming,333,23,90,YouTube,Positive
+2025-01-03,Gaming updates are exciting players worldwide,#Gaming,346,91,135,Facebook,Positive
+2025-01-03,AI is changing the future of technology,#AI,370,42,84,Facebook,Positive
+2025-01-03,Education technology is becoming more popular,#Education,189,29,62,Twitter,Positive
+2025-01-03,Online education is transforming learning,#Education,155,8,39,Instagram,Neutral
+2025-01-03,A new game release is trending,#Gaming,307,60,73,Twitter,Positive
+2025-01-03,The film trailer is trending on social media,#Movies,289,39,108,LinkedIn,Positive
+2025-01-03,The film trailer is trending on social media,#Movies,288,59,120,Instagram,Positive
+2025-01-03,Movie fans are discussing the latest release,#Movies,216,34,60,Facebook,Positive
+2025-01-03,The latest sports event is trending today,#Sports,287,22,66,Instagram,Positive
+2025-01-03,Digital business growth continues,#Business,211,36,66,YouTube,Positive
+2025-01-03,Gaming updates are exciting players worldwide,#Gaming,269,18,66,Instagram,Positive
+2025-01-03,Great cricket match today,#Cricket,238,77,86,YouTube,Positive
+2025-01-03,New technology trends are changing daily life,#Technology,157,31,52,LinkedIn,Positive
+2025-01-03,Online education is transforming learning,#Education,225,48,90,Twitter,Positive
+2025-01-03,Online education is transforming learning,#Education,213,62,52,Instagram,Positive
+2025-01-03,New technology trends are changing daily life,#Technology,214,43,77,YouTube,Positive
+2025-01-03,A new game release is trending,#Gaming,156,15,14,Instagram,Neutral
+2025-01-03,Startup innovation is attracting attention,#Business,164,25,58,Facebook,Positive
+2025-01-03,Digital business growth continues,#Business,170,38,44,Facebook,Positive
+2025-01-03,Gamers are sharing their latest achievements,#Gaming,185,35,56,LinkedIn,Positive
+2025-01-03,Amazing cricket performance by the team,#Cricket,305,67,68,Twitter,Positive
+2025-01-03,The latest sports event is trending today,#Sports,332,26,129,Twitter,Positive
+2025-01-03,Students are discussing new learning tools,#Education,205,33,58,LinkedIn,Positive
+2025-01-03,The latest sports event is trending today,#Sports,137,23,52,Twitter,Positive
+2025-01-03,Students are discussing new learning tools,#Education,136,9,33,YouTube,Neutral
+2025-01-03,New AI tools are becoming popular,#AI,105,9,20,LinkedIn,Negative
+2025-01-04,Cricket fans are excited for the upcoming match,#Cricket,316,63,72,Facebook,Positive
+2025-01-04,Students are discussing new learning tools,#Education,208,33,18,Facebook,Positive
+2025-01-04,New technology trends are changing daily life,#Technology,278,47,103,Twitter,Positive
+2025-01-04,AI is changing the future of technology,#AI,228,45,59,Twitter,Positive
+2025-01-04,Great cricket match today,#Cricket,371,82,79,Facebook,Positive
+2025-01-04,Gaming updates are exciting players worldwide,#Gaming,214,8,25,Twitter,Positive
+2025-01-04,Cricket fans are excited for the upcoming match,#Cricket,305,51,67,LinkedIn,Positive
+2025-01-04,Education technology is becoming more popular,#Education,224,41,91,Instagram,Positive
+2025-01-04,Innovation in technology continues to grow,#Technology,231,10,55,YouTube,Positive
+2025-01-04,New AI tools are becoming popular,#AI,209,15,52,Twitter,Positive
+2025-01-04,Gaming updates are exciting players worldwide,#Gaming,295,20,141,LinkedIn,Positive
+2025-01-04,Cricket fans are excited for the upcoming match,#Cricket,412,79,160,Facebook,Positive
+2025-01-04,Startup innovation is attracting attention,#Business,102,20,26,Twitter,Neutral
+2025-01-04,Movie fans are discussing the latest release,#Movies,357,58,139,YouTube,Positive
+2025-01-04,Students are discussing new learning tools,#Education,244,44,75,Facebook,Positive
+2025-01-04,A new game release is trending,#Gaming,268,61,46,Facebook,Positive
+2025-01-04,Artificial intelligence innovation is growing rapidly,#AI,253,38,65,Instagram,Positive
+2025-01-04,Digital business growth continues,#Business,118,17,20,Facebook,Negative
+2025-01-04,The latest sports event is trending today,#Sports,250,28,45,YouTube,Positive
+2025-01-04,A new game release is trending,#Gaming,198,46,54,Facebook,Positive
+2025-01-04,Startup innovation is attracting attention,#Business,158,31,41,YouTube,Positive
+2025-01-04,Great cricket match today,#Cricket,225,39,88,YouTube,Positive
+2025-01-04,A new movie is getting attention online,#Movies,272,31,61,YouTube,Positive
+2025-01-04,Cricket fans are excited for the upcoming match,#Cricket,341,61,98,Facebook,Positive
+2025-01-04,Amazing cricket performance by the team,#Cricket,352,38,130,LinkedIn,Positive
+2025-01-04,Startup innovation is attracting attention,#Business,127,9,63,Facebook,Positive
+2025-01-04,Business trends are changing the market,#Business,189,19,76,Twitter,Positive
+2025-01-04,Great cricket match today,#Cricket,340,73,18,Twitter,Positive
+2025-01-04,Sports fans are celebrating a great performance,#Sports,206,28,34,YouTube,Positive
+2025-01-04,Students are discussing new learning tools,#Education,140,28,32,LinkedIn,Neutral
+2025-01-05,The film trailer is trending on social media,#Movies,194,20,51,Instagram,Positive
+2025-01-05,The latest sports event is trending today,#Sports,112,15,25,Twitter,Negative
+2025-01-05,Great cricket match today,#Cricket,196,41,49,Facebook,Positive
+2025-01-05,The film trailer is trending on social media,#Movies,252,44,63,Instagram,Positive
+2025-01-05,The film trailer is trending on social media,#Movies,164,16,48,Instagram,Positive
+2025-01-05,Cricket fans are excited for the upcoming match,#Cricket,331,56,81,Instagram,Positive
+2025-01-05,The film trailer is trending on social media,#Movies,249,20,66,Facebook,Positive
+2025-01-05,Students are discussing new learning tools,#Education,191,17,53,Twitter,Positive
+2025-01-05,New AI tools are becoming popular,#AI,223,17,78,YouTube,Positive
+2025-01-05,Artificial intelligence innovation is growing rapidly,#AI,239,46,38,Instagram,Positive
+2025-01-05,Digital business growth continues,#Business,113,5,37,LinkedIn,Neutral
+2025-01-05,New technology trends are changing daily life,#Technology,277,35,97,Twitter,Positive
+2025-01-05,Cricket fans are excited for the upcoming match,#Cricket,218,42,49,YouTube,Positive
+2025-01-05,New AI tools are becoming popular,#AI,177,35,56,Twitter,Positive
+2025-01-05,Education technology is becoming more popular,#Education,172,27,61,Twitter,Positive
+2025-01-05,An exciting game attracted many fans,#Sports,219,20,89,LinkedIn,Positive
+2025-01-05,AI is changing the future of technology,#AI,228,43,52,LinkedIn,Positive
+2025-01-05,Technology is evolving rapidly,#Technology,316,76,81,Instagram,Positive
+2025-01-05,Cricket fans are excited for the upcoming match,#Cricket,202,27,109,Twitter,Positive
+2025-01-05,Business trends are changing the market,#Business,250,34,58,Facebook,Positive
+2025-01-05,Movie fans are discussing the latest release,#Movies,329,4,93,LinkedIn,Positive
+2025-01-05,An exciting game attracted many fans,#Sports,357,13,96,Twitter,Positive
+2025-01-05,Movie fans are discussing the latest release,#Movies,197,49,55,Facebook,Positive
+2025-01-05,Business trends are changing the market,#Business,175,16,55,Facebook,Positive
+2025-01-05,Students are discussing new learning tools,#Education,242,26,85,LinkedIn,Positive
+2025-01-05,The latest sports event is trending today,#Sports,267,68,86,LinkedIn,Positive
+2025-01-05,Education technology is becoming more popular,#Education,186,14,79,Instagram,Positive
+2025-01-05,Gaming updates are exciting players worldwide,#Gaming,359,73,73,YouTube,Positive
+2025-01-05,Business trends are changing the market,#Business,164,16,40,LinkedIn,Positive
+2025-01-05,Movie fans are discussing the latest release,#Movies,223,26,46,Twitter,Positive
+2025-01-06,Gamers are sharing their latest achievements,#Gaming,273,31,58,LinkedIn,Positive
+2025-01-06,Artificial intelligence innovation is growing rapidly,#AI,326,77,110,Facebook,Positive
+2025-01-06,An exciting game attracted many fans,#Sports,431,107,125,Twitter,Positive
+2025-01-06,Business trends are changing the market,#Business,103,11,7,Twitter,Negative
+2025-01-06,Movie fans are discussing the latest release,#Movies,228,41,34,Instagram,Positive
+2025-01-06,Great cricket match today,#Cricket,279,74,104,YouTube,Positive
+2025-01-06,The latest sports event is trending today,#Sports,307,43,63,Facebook,Positive
+2025-01-06,New AI tools are becoming popular,#AI,246,57,47,Instagram,Positive
+2025-01-06,New technology trends are changing daily life,#Technology,356,35,72,Facebook,Positive
+2025-01-06,Startup innovation is attracting attention,#Business,285,50,106,LinkedIn,Positive
+2025-01-06,Technology is evolving rapidly,#Technology,185,36,43,Twitter,Positive
+2025-01-06,Students are discussing new learning tools,#Education,229,64,66,Twitter,Positive
+2025-01-06,Startup innovation is attracting attention,#Business,179,20,54,Instagram,Positive
+2025-01-06,The film trailer is trending on social media,#Movies,213,34,23,Instagram,Positive
+2025-01-06,Innovation in technology continues to grow,#Technology,194,23,30,Instagram,Positive
+2025-01-06,New technology trends are changing daily life,#Technology,243,31,90,Instagram,Positive
+2025-01-06,Amazing cricket performance by the team,#Cricket,351,42,70,Instagram,Positive
+2025-01-06,Movie fans are discussing the latest release,#Movies,250,52,65,Facebook,Positive
+2025-01-06,New technology trends are changing daily life,#Technology,245,37,116,LinkedIn,Positive
+2025-01-06,Gaming updates are exciting players worldwide,#Gaming,212,34,55,YouTube,Positive
+2025-01-06,New technology trends are changing daily life,#Technology,164,38,44,Facebook,Positive
+2025-01-06,Innovation in technology continues to grow,#Technology,267,43,80,YouTube,Positive
+2025-01-06,Gamers are sharing their latest achievements,#Gaming,240,43,90,Facebook,Positive
+2025-01-06,Online education is transforming learning,#Education,97,24,45,LinkedIn,Neutral
+2025-01-06,Technology is evolving rapidly,#Technology,225,52,46,YouTube,Positive
+2025-01-06,Education technology is becoming more popular,#Education,196,31,43,LinkedIn,Positive
+2025-01-06,New technology trends are changing daily life,#Technology,133,8,33,LinkedIn,Negative
+2025-01-06,The latest sports event is trending today,#Sports,376,88,138,YouTube,Positive
+2025-01-06,Gaming updates are exciting players worldwide,#Gaming,205,37,86,LinkedIn,Positive
+2025-01-06,Innovation in technology continues to grow,#Technology,285,51,119,Twitter,Positive
+2025-01-07,New AI tools are becoming popular,#AI,239,45,58,YouTube,Positive
+2025-01-07,An exciting game attracted many fans,#Sports,268,49,127,Facebook,Positive
+2025-01-07,Amazing cricket performance by the team,#Cricket,455,73,142,Facebook,Positive
+2025-01-07,Great cricket match today,#Cricket,334,51,87,Twitter,Positive
+2025-01-07,Gaming updates are exciting players worldwide,#Gaming,230,35,63,LinkedIn,Positive
+2025-01-07,Innovation in technology continues to grow,#Technology,246,54,79,Facebook,Positive
+2025-01-07,New technology trends are changing daily life,#Technology,102,15,45,YouTube,Neutral
+2025-01-07,Movie fans are discussing the latest release,#Movies,278,41,72,LinkedIn,Positive
+2025-01-07,Students are discussing new learning tools,#Education,155,14,48,Twitter,Positive
+2025-01-07,Gamers are sharing their latest achievements,#Gaming,227,40,73,YouTube,Positive
+2025-01-07,A new game release is trending,#Gaming,312,49,46,Twitter,Positive
+2025-01-07,Innovation in technology continues to grow,#Technology,239,23,33,Instagram,Positive
+2025-01-07,Students are discussing new learning tools,#Education,203,24,66,Twitter,Positive
+2025-01-07,A new game release is trending,#Gaming,186,26,65,Instagram,Positive
+2025-01-07,Business trends are changing the market,#Business,192,33,24,Facebook,Positive
+2025-01-07,Amazing cricket performance by the team,#Cricket,355,106,132,YouTube,Positive
+2025-01-07,Gamers are sharing their latest achievements,#Gaming,279,55,54,Twitter,Positive
+2025-01-07,The film trailer is trending on social media,#Movies,171,25,55,YouTube,Positive
+2025-01-07,Sports fans are celebrating a great performance,#Sports,252,31,108,Facebook,Positive
+2025-01-07,New technology trends are changing daily life,#Technology,280,17,55,YouTube,Positive
+2025-01-07,Artificial intelligence innovation is growing rapidly,#AI,345,38,94,Facebook,Positive
+2025-01-07,A new game release is trending,#Gaming,276,77,79,YouTube,Positive
+2025-01-07,Online education is transforming learning,#Education,207,46,91,Instagram,Positive
+2025-01-07,Students are discussing new learning tools,#Education,185,23,54,Facebook,Positive
+2025-01-07,Gamers are sharing their latest achievements,#Gaming,138,12,51,Twitter,Positive
+2025-01-07,New technology trends are changing daily life,#Technology,288,29,91,YouTube,Positive
+2025-01-07,Startup innovation is attracting attention,#Business,165,42,59,Facebook,Positive
+2025-01-07,Digital business growth continues,#Business,208,31,52,LinkedIn,Positive
+2025-01-07,AI is changing the future of technology,#AI,281,83,83,Facebook,Positive
+2025-01-07,Gaming updates are exciting players worldwide,#Gaming,138,35,39,Instagram,Positive
+2025-01-08,Cricket fans are excited for the upcoming match,#Cricket,251,37,35,Facebook,Positive
+2025-01-08,New technology trends are changing daily life,#Technology,195,33,50,Twitter,Positive
+2025-01-08,Business trends are changing the market,#Business,217,21,30,LinkedIn,Positive
+2025-01-08,A new movie is getting attention online,#Movies,213,6,90,Instagram,Positive
+2025-01-08,Digital business growth continues,#Business,196,28,63,YouTube,Positive
+2025-01-08,Education technology is becoming more popular,#Education,150,40,56,Facebook,Positive
+2025-01-08,The latest sports event is trending today,#Sports,286,39,56,Instagram,Positive
+2025-01-08,A new game release is trending,#Gaming,187,26,18,Instagram,Positive
+2025-01-08,Sports fans are celebrating a great performance,#Sports,307,58,44,Twitter,Positive
+2025-01-08,Amazing cricket performance by the team,#Cricket,228,13,65,YouTube,Positive
+2025-01-08,Digital business growth continues,#Business,231,28,43,Facebook,Positive
+2025-01-08,Cricket fans are excited for the upcoming match,#Cricket,225,49,73,Facebook,Positive
+2025-01-08,The film trailer is trending on social media,#Movies,315,58,75,Twitter,Positive
+2025-01-08,A new game release is trending,#Gaming,302,80,112,Twitter,Positive
+2025-01-08,Students are discussing new learning tools,#Education,90,7,25,YouTube,Neutral
+2025-01-08,The latest sports event is trending today,#Sports,262,27,54,Twitter,Positive
+2025-01-08,Business trends are changing the market,#Business,211,11,67,Instagram,Positive
+2025-01-08,AI is changing the future of technology,#AI,238,26,0,YouTube,Positive
+2025-01-08,Cricket fans are excited for the upcoming match,#Cricket,262,51,53,YouTube,Positive
+2025-01-08,Artificial intelligence innovation is growing rapidly,#AI,272,39,68,Twitter,Positive
+2025-01-08,Students are discussing new learning tools,#Education,173,47,71,Instagram,Positive
+2025-01-08,Gaming updates are exciting players worldwide,#Gaming,224,29,56,Facebook,Positive
+2025-01-08,The film trailer is trending on social media,#Movies,235,24,19,Facebook,Positive
+2025-01-08,Education technology is becoming more popular,#Education,122,22,12,YouTube,Neutral
+2025-01-08,Innovation in technology continues to grow,#Technology,193,18,70,Instagram,Positive
+2025-01-08,A new game release is trending,#Gaming,247,63,175,Instagram,Positive
+2025-01-08,New technology trends are changing daily life,#Technology,234,32,71,YouTube,Positive
+2025-01-08,Artificial intelligence innovation is growing rapidly,#AI,123,13,52,LinkedIn,Negative
+2025-01-08,Great cricket match today,#Cricket,356,86,45,LinkedIn,Positive
+2025-01-08,New AI tools are becoming popular,#AI,145,14,58,LinkedIn,Positive
+2025-01-09,The film trailer is trending on social media,#Movies,262,30,77,LinkedIn,Positive
+2025-01-09,The latest sports event is trending today,#Sports,455,57,74,LinkedIn,Positive
+2025-01-09,Startup innovation is attracting attention,#Business,190,17,43,Instagram,Positive
+2025-01-09,Cricket fans are excited for the upcoming match,#Cricket,332,74,105,Facebook,Positive
+2025-01-09,Innovation in technology continues to grow,#Technology,276,17,67,Facebook,Positive
+2025-01-09,Digital business growth continues,#Business,256,50,93,Instagram,Positive
+2025-01-09,Startup innovation is attracting attention,#Business,223,29,45,LinkedIn,Positive
+2025-01-09,New technology trends are changing daily life,#Technology,250,42,91,Twitter,Positive
+2025-01-09,Gaming updates are exciting players worldwide,#Gaming,276,54,97,Instagram,Positive
+2025-01-09,Startup innovation is attracting attention,#Business,119,7,16,Instagram,Negative
+2025-01-09,Amazing cricket performance by the team,#Cricket,408,52,51,Instagram,Positive
+2025-01-09,A new movie is getting attention online,#Movies,298,65,92,YouTube,Positive
+2025-01-09,Business trends are changing the market,#Business,256,62,67,YouTube,Positive
+2025-01-09,An exciting game attracted many fans,#Sports,276,55,100,YouTube,Positive
+2025-01-09,Gaming updates are exciting players worldwide,#Gaming,210,30,46,Facebook,Positive
+2025-01-09,Innovation in technology continues to grow,#Technology,170,9,39,YouTube,Positive
+2025-01-09,New AI tools are becoming popular,#AI,257,37,53,Twitter,Positive
+2025-01-09,Gaming updates are exciting players worldwide,#Gaming,282,29,116,Twitter,Positive
+2025-01-09,Gaming updates are exciting players worldwide,#Gaming,316,57,96,LinkedIn,Positive
+2025-01-09,Digital business growth continues,#Business,155,26,50,LinkedIn,Positive
+2025-01-09,New AI tools are becoming popular,#AI,278,72,96,Facebook,Positive
+2025-01-09,Education technology is becoming more popular,#Education,152,21,43,Instagram,Positive
+2025-01-09,Movie fans are discussing the latest release,#Movies,265,38,62,Facebook,Positive
+2025-01-09,Students are discussing new learning tools,#Education,148,22,10,Instagram,Neutral
+2025-01-09,Digital business growth continues,#Business,77,12,7,Twitter,Neutral
+2025-01-09,Education technology is becoming more popular,#Education,166,32,46,Facebook,Positive
+2025-01-09,Gaming updates are exciting players worldwide,#Gaming,321,65,74,LinkedIn,Positive
+2025-01-09,Amazing cricket performance by the team,#Cricket,408,40,129,Facebook,Positive
+2025-01-09,Students are discussing new learning tools,#Education,130,10,54,YouTube,Neutral
+2025-01-09,Great cricket match today,#Cricket,350,73,135,LinkedIn,Positive
+2025-01-10,AI is changing the future of technology,#AI,347,70,74,YouTube,Positive
+2025-01-10,Artificial intelligence innovation is growing rapidly,#AI,293,57,108,Facebook,Positive
+2025-01-10,A new game release is trending,#Gaming,253,20,45,Facebook,Positive
+2025-01-10,Sports fans are celebrating a great performance,#Sports,273,54,79,YouTube,Positive
+2025-01-10,Education technology is becoming more popular,#Education,224,51,58,YouTube,Positive
+2025-01-10,The film trailer is trending on social media,#Movies,217,47,48,Twitter,Positive
+2025-01-10,Great cricket match today,#Cricket,156,30,37,Facebook,Positive
+2025-01-10,Gamers are sharing their latest achievements,#Gaming,255,58,84,Facebook,Positive
+2025-01-10,Amazing cricket performance by the team,#Cricket,283,19,91,Instagram,Positive
+2025-01-10,Technology is evolving rapidly,#Technology,263,45,54,LinkedIn,Positive
+2025-01-10,New AI tools are becoming popular,#AI,190,26,61,YouTube,Positive
+2025-01-10,Technology is evolving rapidly,#Technology,164,12,106,LinkedIn,Positive
+2025-01-10,Students are discussing new learning tools,#Education,181,25,76,LinkedIn,Positive
+2025-01-10,Digital business growth continues,#Business,171,22,46,YouTube,Positive
+2025-01-10,Great cricket match today,#Cricket,159,34,52,Instagram,Positive
+2025-01-10,A new movie is getting attention online,#Movies,264,61,126,Instagram,Positive
+2025-01-10,Gamers are sharing their latest achievements,#Gaming,338,30,94,YouTube,Positive
+2025-01-10,A new movie is getting attention online,#Movies,333,33,60,Twitter,Positive
+2025-01-10,Amazing cricket performance by the team,#Cricket,354,52,68,YouTube,Positive
+2025-01-10,Gamers are sharing their latest achievements,#Gaming,167,46,55,Twitter,Positive
+2025-01-10,Artificial intelligence innovation is growing rapidly,#AI,254,28,79,YouTube,Positive
+2025-01-10,New AI tools are becoming popular,#AI,327,71,65,Facebook,Positive
+2025-01-10,Business trends are changing the market,#Business,206,15,55,Twitter,Positive
+2025-01-10,Cricket fans are excited for the upcoming match,#Cricket,342,34,115,Facebook,Positive
+2025-01-10,Cricket fans are excited for the upcoming match,#Cricket,356,42,132,LinkedIn,Positive
+2025-01-10,Cricket fans are excited for the upcoming match,#Cricket,308,40,84,Instagram,Positive
+2025-01-10,Business trends are changing the market,#Business,179,36,62,LinkedIn,Positive
+2025-01-10,Online education is transforming learning,#Education,193,55,44,Facebook,Positive
+2025-01-10,Gaming updates are exciting players worldwide,#Gaming,252,22,41,Facebook,Positive
+2025-01-10,Business trends are changing the market,#Business,178,37,59,LinkedIn,Positive
+2025-01-11,Sports fans are celebrating a great performance,#Sports,269,40,68,LinkedIn,Positive
+2025-01-11,The film trailer is trending on social media,#Movies,329,62,92,Instagram,Positive
+2025-01-11,The film trailer is trending on social media,#Movies,217,44,67,YouTube,Positive
+2025-01-11,The latest sports event is trending today,#Sports,294,40,78,YouTube,Positive
+2025-01-11,Digital business growth continues,#Business,159,53,41,Twitter,Positive
+2025-01-11,Students are discussing new learning tools,#Education,157,27,30,Facebook,Positive
+2025-01-11,Great cricket match today,#Cricket,254,31,78,Facebook,Positive
+2025-01-11,Digital business growth continues,#Business,188,15,59,YouTube,Positive
+2025-01-11,Cricket fans are excited for the upcoming match,#Cricket,377,52,64,Facebook,Positive
+2025-01-11,Gamers are sharing their latest achievements,#Gaming,300,58,51,YouTube,Positive
+2025-01-11,Movie fans are discussing the latest release,#Movies,276,29,41,YouTube,Positive
+2025-01-11,The film trailer is trending on social media,#Movies,116,25,20,Facebook,Neutral
+2025-01-11,An exciting game attracted many fans,#Sports,360,65,43,LinkedIn,Positive
+2025-01-11,Amazing cricket performance by the team,#Cricket,297,48,121,Twitter,Positive
+2025-01-11,Sports fans are celebrating a great performance,#Sports,223,40,49,YouTube,Positive
+2025-01-11,Digital business growth continues,#Business,201,29,25,YouTube,Positive
+2025-01-11,An exciting game attracted many fans,#Sports,243,58,47,Instagram,Positive
+2025-01-11,Digital business growth continues,#Business,178,23,63,Facebook,Positive
+2025-01-11,Business trends are changing the market,#Business,220,32,45,Facebook,Positive
+2025-01-11,The film trailer is trending on social media,#Movies,382,70,164,Facebook,Positive
+2025-01-11,Startup innovation is attracting attention,#Business,86,9,22,YouTube,Neutral
+2025-01-11,Students are discussing new learning tools,#Education,144,31,7,Facebook,Neutral
+2025-01-11,New AI tools are becoming popular,#AI,275,42,112,LinkedIn,Positive
+2025-01-11,Sports fans are celebrating a great performance,#Sports,243,44,50,YouTube,Positive
+2025-01-11,A new movie is getting attention online,#Movies,326,72,91,YouTube,Positive
+2025-01-11,An exciting game attracted many fans,#Sports,309,50,100,Facebook,Positive
+2025-01-11,Business trends are changing the market,#Business,174,22,95,Instagram,Positive
+2025-01-11,Education technology is becoming more popular,#Education,151,41,29,LinkedIn,Positive
+2025-01-11,The latest sports event is trending today,#Sports,246,58,77,YouTube,Positive
+2025-01-11,An exciting game attracted many fans,#Sports,272,41,23,Twitter,Positive
+2025-01-12,Cricket fans are excited for the upcoming match,#Cricket,355,47,205,LinkedIn,Positive
+2025-01-12,Business trends are changing the market,#Business,111,33,20,Twitter,Neutral
+2025-01-12,New AI tools are becoming popular,#AI,226,33,81,YouTube,Positive
+2025-01-12,Business trends are changing the market,#Business,183,36,34,Instagram,Positive
+2025-01-12,New technology trends are changing daily life,#Technology,251,54,69,Facebook,Positive
+2025-01-12,The film trailer is trending on social media,#Movies,291,41,64,YouTube,Positive
+2025-01-12,Students are discussing new learning tools,#Education,159,25,39,Instagram,Positive
+2025-01-12,Startup innovation is attracting attention,#Business,161,26,44,LinkedIn,Positive
+2025-01-12,The latest sports event is trending today,#Sports,293,3,66,Twitter,Positive
+2025-01-12,The film trailer is trending on social media,#Movies,340,44,114,Twitter,Positive
+2025-01-12,Startup innovation is attracting attention,#Business,224,53,104,Facebook,Positive
+2025-01-12,Innovation in technology continues to grow,#Technology,175,35,41,YouTube,Positive
+2025-01-12,Sports fans are celebrating a great performance,#Sports,363,51,0,Facebook,Positive
+2025-01-12,Education technology is becoming more popular,#Education,207,19,50,YouTube,Positive
+2025-01-12,Sports fans are celebrating a great performance,#Sports,252,21,77,YouTube,Positive
+2025-01-12,Gaming updates are exciting players worldwide,#Gaming,181,33,46,YouTube,Positive
+2025-01-12,An exciting game attracted many fans,#Sports,251,38,86,Instagram,Positive
+2025-01-12,Business trends are changing the market,#Business,148,31,31,Twitter,Positive
+2025-01-12,Business trends are changing the market,#Business,137,21,52,Facebook,Positive
+2025-01-12,New AI tools are becoming popular,#AI,278,44,79,Instagram,Positive
+2025-01-12,Technology is evolving rapidly,#Technology,156,31,38,Twitter,Positive
+2025-01-12,Business trends are changing the market,#Business,183,27,62,Instagram,Positive
+2025-01-12,Students are discussing new learning tools,#Education,213,33,91,LinkedIn,Positive
+2025-01-12,Innovation in technology continues to grow,#Technology,145,40,34,Instagram,Positive
+2025-01-12,Gaming updates are exciting players worldwide,#Gaming,283,64,34,Instagram,Positive
+2025-01-12,AI is changing the future of technology,#AI,235,53,62,YouTube,Positive
+2025-01-12,Education technology is becoming more popular,#Education,155,29,34,Instagram,Positive
+2025-01-12,Technology is evolving rapidly,#Technology,230,42,42,Twitter,Positive
+2025-01-12,Sports fans are celebrating a great performance,#Sports,371,71,51,Twitter,Positive
+2025-01-12,An exciting game attracted many fans,#Sports,322,71,99,YouTube,Positive
+2025-01-13,Sports fans are celebrating a great performance,#Sports,426,130,128,YouTube,Positive
+2025-01-13,Gamers are sharing their latest achievements,#Gaming,385,33,74,Facebook,Positive
+2025-01-13,The latest sports event is trending today,#Sports,430,16,76,Facebook,Positive
+2025-01-13,Artificial intelligence innovation is growing rapidly,#AI,247,68,53,Instagram,Positive
+2025-01-13,Education technology is becoming more popular,#Education,72,11,30,Facebook,Neutral
+2025-01-13,Students are discussing new learning tools,#Education,155,30,55,YouTube,Positive
+2025-01-13,Business trends are changing the market,#Business,211,25,49,Twitter,Positive
+2025-01-13,Students are discussing new learning tools,#Education,108,14,28,Instagram,Negative
+2025-01-13,Gamers are sharing their latest achievements,#Gaming,310,59,60,Instagram,Positive
+2025-01-13,New AI tools are becoming popular,#AI,312,31,117,Twitter,Positive
+2025-01-13,Technology is evolving rapidly,#Technology,245,20,60,Instagram,Positive
+2025-01-13,A new game release is trending,#Gaming,217,36,59,Instagram,Positive
+2025-01-13,Innovation in technology continues to grow,#Technology,279,44,79,Instagram,Positive
+2025-01-13,Online education is transforming learning,#Education,228,14,51,LinkedIn,Positive
+2025-01-13,Digital business growth continues,#Business,165,19,24,LinkedIn,Neutral
+2025-01-13,Gaming updates are exciting players worldwide,#Gaming,348,40,123,YouTube,Positive
+2025-01-13,An exciting game attracted many fans,#Sports,323,63,129,LinkedIn,Positive
+2025-01-13,A new movie is getting attention online,#Movies,226,39,78,YouTube,Positive
+2025-01-13,The latest sports event is trending today,#Sports,140,16,26,LinkedIn,Neutral
+2025-01-13,Business trends are changing the market,#Business,254,39,47,Instagram,Positive
+2025-01-13,Business trends are changing the market,#Business,238,29,61,Twitter,Positive
+2025-01-13,Innovation in technology continues to grow,#Technology,210,34,59,Instagram,Positive
+2025-01-13,Sports fans are celebrating a great performance,#Sports,289,43,53,YouTube,Positive
+2025-01-13,Digital business growth continues,#Business,187,28,52,YouTube,Positive
+2025-01-13,Online education is transforming learning,#Education,237,40,47,YouTube,Positive
+2025-01-13,Online education is transforming learning,#Education,168,30,51,Instagram,Positive
+2025-01-13,Sports fans are celebrating a great performance,#Sports,254,32,43,Twitter,Positive
+2025-01-13,A new game release is trending,#Gaming,337,39,100,Instagram,Positive
+2025-01-13,The film trailer is trending on social media,#Movies,266,36,112,Twitter,Positive
+2025-01-13,New technology trends are changing daily life,#Technology,220,23,80,Twitter,Positive
+2025-01-14,Artificial intelligence innovation is growing rapidly,#AI,294,65,35,YouTube,Positive
+2025-01-14,Innovation in technology continues to grow,#Technology,258,51,63,YouTube,Positive
+2025-01-14,Startup innovation is attracting attention,#Business,207,34,97,YouTube,Positive
+2025-01-14,AI is changing the future of technology,#AI,198,40,47,Instagram,Positive
+2025-01-14,Amazing cricket performance by the team,#Cricket,401,14,96,YouTube,Positive
+2025-01-14,Education technology is becoming more popular,#Education,223,45,50,Instagram,Positive
+2025-01-14,Innovation in technology continues to grow,#Technology,222,23,75,Twitter,Positive
+2025-01-14,Gamers are sharing their latest achievements,#Gaming,280,49,9,LinkedIn,Positive
+2025-01-14,Gaming updates are exciting players worldwide,#Gaming,186,15,39,YouTube,Positive
+2025-01-14,Students are discussing new learning tools,#Education,184,35,73,LinkedIn,Positive
+2025-01-14,Innovation in technology continues to grow,#Technology,213,43,74,LinkedIn,Positive
+2025-01-14,Amazing cricket performance by the team,#Cricket,352,40,119,Twitter,Positive
+2025-01-14,New AI tools are becoming popular,#AI,158,30,49,LinkedIn,Positive
+2025-01-14,Digital business growth continues,#Business,202,20,49,Twitter,Positive
+2025-01-14,New technology trends are changing daily life,#Technology,161,21,51,Twitter,Positive
+2025-01-14,Movie fans are discussing the latest release,#Movies,146,20,44,YouTube,Positive
+2025-01-14,An exciting game attracted many fans,#Sports,193,28,61,Facebook,Positive
+2025-01-14,Business trends are changing the market,#Business,222,48,71,LinkedIn,Positive
+2025-01-14,Movie fans are discussing the latest release,#Movies,266,27,114,LinkedIn,Positive
+2025-01-14,The latest sports event is trending today,#Sports,257,51,85,LinkedIn,Positive
+2025-01-14,Gamers are sharing their latest achievements,#Gaming,169,40,30,YouTube,Positive
+2025-01-14,Cricket fans are excited for the upcoming match,#Cricket,355,34,177,Instagram,Positive
+2025-01-14,Startup innovation is attracting attention,#Business,210,45,44,LinkedIn,Positive
+2025-01-14,The latest sports event is trending today,#Sports,392,31,160,LinkedIn,Positive
+2025-01-14,Gaming updates are exciting players worldwide,#Gaming,291,41,99,YouTube,Positive
+2025-01-14,Artificial intelligence innovation is growing rapidly,#AI,258,17,81,LinkedIn,Positive
+2025-01-14,The film trailer is trending on social media,#Movies,354,73,113,Instagram,Positive
+2025-01-14,A new movie is getting attention online,#Movies,175,27,59,LinkedIn,Positive
+2025-01-14,Online education is transforming learning,#Education,126,23,21,LinkedIn,Neutral
+2025-01-14,New AI tools are becoming popular,#AI,220,27,23,YouTube,Positive
+2025-01-15,Technology is evolving rapidly,#Technology,232,16,44,Twitter,Positive
+2025-01-15,Students are discussing new learning tools,#Education,219,48,56,Twitter,Positive
+2025-01-15,New technology trends are changing daily life,#Technology,238,61,32,Instagram,Positive
+2025-01-15,Startup innovation is attracting attention,#Business,167,13,64,YouTube,Positive
+2025-01-15,Cricket fans are excited for the upcoming match,#Cricket,416,66,90,Twitter,Positive
+2025-01-15,Innovation in technology continues to grow,#Technology,329,63,114,LinkedIn,Positive
+2025-01-15,An exciting game attracted many fans,#Sports,220,36,30,Facebook,Positive
+2025-01-15,New technology trends are changing daily life,#Technology,252,63,81,Twitter,Positive
+2025-01-15,Gamers are sharing their latest achievements,#Gaming,340,77,145,YouTube,Positive
+2025-01-15,Amazing cricket performance by the team,#Cricket,274,55,106,LinkedIn,Positive
+2025-01-15,The latest sports event is trending today,#Sports,266,35,59,YouTube,Positive
+2025-01-15,The latest sports event is trending today,#Sports,239,26,53,Instagram,Positive
+2025-01-15,The latest sports event is trending today,#Sports,297,15,95,YouTube,Positive
+2025-01-15,Cricket fans are excited for the upcoming match,#Cricket,342,44,129,Facebook,Positive
+2025-01-15,Digital business growth continues,#Business,231,34,47,Twitter,Positive
+2025-01-15,A new game release is trending,#Gaming,296,61,49,Facebook,Positive
+2025-01-15,Innovation in technology continues to grow,#Technology,240,43,61,Instagram,Positive
+2025-01-15,Students are discussing new learning tools,#Education,199,19,40,LinkedIn,Positive
+2025-01-15,Cricket fans are excited for the upcoming match,#Cricket,250,22,4,YouTube,Positive
+2025-01-15,Cricket fans are excited for the upcoming match,#Cricket,67,10,22,YouTube,Neutral
+2025-01-15,New AI tools are becoming popular,#AI,330,46,103,YouTube,Positive
+2025-01-15,Startup innovation is attracting attention,#Business,234,31,43,LinkedIn,Positive
+2025-01-15,Business trends are changing the market,#Business,202,33,57,Facebook,Positive
+2025-01-15,An exciting game attracted many fans,#Sports,240,32,107,YouTube,Positive
+2025-01-15,Digital business growth continues,#Business,133,20,35,YouTube,Neutral
+2025-01-15,Artificial intelligence innovation is growing rapidly,#AI,340,41,103,LinkedIn,Positive
+2025-01-15,Innovation in technology continues to grow,#Technology,263,19,44,LinkedIn,Positive
+2025-01-15,Movie fans are discussing the latest release,#Movies,460,81,113,Twitter,Positive
+2025-01-15,Sports fans are celebrating a great performance,#Sports,328,28,61,LinkedIn,Positive
+2025-01-15,Amazing cricket performance by the team,#Cricket,426,79,141,Instagram,Positive

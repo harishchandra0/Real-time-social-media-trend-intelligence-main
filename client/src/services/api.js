@@ -77,6 +77,9 @@ const request = async (path, options = {}, timeoutMs = 4500) => {
     return data;
   } catch (err) {
     clearTimeout(timer);
+    if (err?.name === 'AbortError') {
+      throw new Error('Request timed out. Try a smaller batch or check connection.');
+    }
     throw err;
   }
 };
@@ -296,14 +299,14 @@ export const clientApi = {
     }
   },
 
-  async uploadCSV({ csvText, filename, records }) {
+  async uploadCSV({ csvText, filename, records, chunkIndex = 0, totalChunks = 1 }) {
     return await request(
       '/upload',
       {
         method: 'POST',
-        body: JSON.stringify({ csvText, filename, records })
+        body: JSON.stringify({ csvText, filename, records, chunkIndex, totalChunks })
       },
-      15000
+      90000
     );
   },
 

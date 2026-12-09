@@ -87,10 +87,26 @@ export default function Predictions() {
               onChange={(e) => setTargetHashtag(e.target.value)}
               className="admin-input-styled"
             >
-              <option value="#AI">#AI (Artificial Intelligence)</option>
-              <option value="#Cricket">#Cricket (Sports Velocity)</option>
-              <option value="#Technology">#Technology (Tech Trends)</option>
+              <option value="#AI">#AI (Technology)</option>
+              <option value="#Cricket">#Cricket (Entertainment)</option>
+              <option value="#Technology">#Technology (Technology)</option>
+              <option value="#Python">#Python (Technology)</option>
+              <option value="#Robotics">#Robotics (Technology)</option>
+              <option value="#Gaming">#Gaming (Entertainment)</option>
               <option value="#Movies">#Movies (Entertainment)</option>
+              <option value="#Music">#Music (Entertainment)</option>
+              <option value="#Football">#Football (Entertainment)</option>
+              <option value="#Fitness">#Fitness (Fitness)</option>
+              <option value="#Education">#Education (Education)</option>
+              <option value="#Science">#Science (Education)</option>
+              <option value="#Books">#Books (Education)</option>
+              <option value="#Space">#Space (Technology)</option>
+              <option value="#Startups">#Startups (Business)</option>
+              <option value="#Travel">#Travel (Travel)</option>
+              <option value="#Food">#Food (Food)</option>
+              <option value="#Fashion">#Fashion (Fashion)</option>
+              <option value="#Climate">#Climate (Culture)</option>
+              <option value="#Photography">#Photography (Lifestyle)</option>
             </select>
           </div>
 

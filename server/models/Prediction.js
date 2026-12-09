@@ -5,18 +5,27 @@ const predictionSchema = new mongoose.Schema(
     trend: {
       type: mongoose.Schema.Types.ObjectId,
       ref: 'Trend',
-      required: [true, 'Associated trend reference is required'],
+      index: true
+    },
+    hashtag: {
+      type: String,
+      trim: true,
+      lowercase: true,
       index: true
     },
     forecastPeriod: {
       type: Number,
       required: [true, 'Forecast period in days is required'],
-      enum: [1, 7, 14, 30],
+      enum: [1, 7, 14, 21, 30],
       default: 7
     },
     predictedGrowth: {
       type: String,
       required: [true, 'Predicted growth rate is required']
+    },
+    confidence: {
+      type: Number,
+      default: 92
     },
     predictionStatus: {
       type: String,

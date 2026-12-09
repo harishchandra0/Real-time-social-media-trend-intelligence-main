@@ -14,7 +14,20 @@ import {
 import { clientApi } from '../services/api';
 import StatusBadge from '../components/StatusBadge';
 
-const PRESET_TAGS = ['#AI', '#Cricket', '#Technology', '#Movies', '#Sports', '#Gaming'];
+const PRESET_TAGS = [
+  '#AI',
+  '#Cricket',
+  '#Technology',
+  '#Python',
+  '#Robotics',
+  '#Gaming',
+  '#Movies',
+  '#Music',
+  '#Fitness',
+  '#Startups',
+  '#Space',
+  '#Travel'
+];
 const HORIZONS = [7, 14, 21, 30];
 
 export default function ForecastPage() {

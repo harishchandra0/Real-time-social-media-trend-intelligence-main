@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useState } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -11,7 +11,6 @@ import UploadPage from './pages/UploadPage';
 import { clientApi } from './services/api';
 
 export default function App() {
-  const [backendOnline, setBackendOnline] = useState(false);
   const [authModalOpen, setAuthModalOpen] = useState(false);
   const [user, setUser] = useState(() => {
     const saved = localStorage.getItem('clientUser');
@@ -25,10 +24,6 @@ export default function App() {
     return null;
   });
 
-  useEffect(() => {
-    clientApi.checkHealth().then(setBackendOnline);
-  }, []);
-
   const handleLogout = () => {
     clientApi.logout();
     setUser(null);
@@ -38,7 +33,6 @@ export default function App() {
     <BrowserRouter>
       <div className="site-wrapper">
         <Navbar
-          backendOnline={backendOnline}
           user={user}
           onOpenAuth={() => setAuthModalOpen(true)}
           onLogout={handleLogout}

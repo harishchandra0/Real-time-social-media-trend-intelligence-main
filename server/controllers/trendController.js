@@ -234,6 +234,91 @@ export const logSearchQuery = async (req, res, next) => {
   }
 };
 
+export const createTrend = async (req, res, next) => {
+  try {
+    const rawTag = String(req.body.hashtag || '').trim().toLowerCase();
+    if (!rawTag || rawTag === '#') {
+      return res.status(400).json({ success: false, message: 'Hashtag is required.' });
+    }
+    const hashtag = rawTag.startsWith('#') ? rawTag : `#${rawTag}`;
+    const trendName = String(req.body.trendName || hashtag.replace(/^#+/, '')).trim();
+    const category = String(req.body.category || 'General').trim() || 'General';
+    const totalPosts = Math.max(0, Number(req.body.totalPosts ?? req.body.posts) || 0);
+    const growthVelocity = Number(req.body.growthVelocity ?? parseFloat(String(req.body.growth || '0').replace('%', ''))) || 0;
+    const growthRate =
+      req.body.growthRate ||
+      `${growthVelocity >= 0 ? '+' : ''}${growthVelocity.toFixed(2)}%`;
+    const allowedStatuses = ['Increasing', 'Highly Trending', 'Stable', 'Declining'];
+    const requestedStatus = String(req.body.trendStatus || req.body.status || '').trim();
+    const trendStatus = allowedStatuses.includes(requestedStatus)
+      ? requestedStatus
+      : mapVelocityToStatus(growthVelocity);
+
+    if (mongoose.connection.readyState === 1) {
+      const existing = await Trend.findOne({ hashtag }).lean();
+      if (existing) {
+        return res.status(409).json({
+          success: false,
+          message: `Hashtag ${hashtag} already exists (Rank #${existing.rank || '-'}).`
+        });
+      }
+
+      let rank = Number(req.body.rank);
+      if (!rank || rank < 1) {
+        const topDoc = await Trend.findOne({ rank: { $gte: 1 } }).sort({ rank: -1 }).select('rank').lean();
+        rank = (topDoc?.rank || 0) + 1;
+      }
+
+      const created = await Trend.create({
+        trendName,
+        hashtag,
+        rank,
+        category,
+        totalPosts,
+        engagement: Number(req.body.engagement) || Math.round(totalPosts * 0.045),
+        growthVelocity,
+        growthRate,
+        trendStatus
+      });
+
+      try {
+        await Activity.create({
+          action: 'Hashtag Added',
+          description: `Admin added ${hashtag} (${category}) at Rank #${rank}`
+        });
+      } catch (e) {}
+
+      return res.status(201).json({
+        success: true,
+        trend: formatTrendDoc(created.toObject(), rank),
+        message: `${hashtag} added to MongoDB at Rank #${rank}!`
+      });
+    }
+
+    const fallbackRank = Number(req.body.rank) || 1;
+    return res.status(201).json({
+      success: true,
+      trend: {
+        id: `local-${Date.now()}`,
+        rank: fallbackRank,
+        hashtag,
+        posts: totalPosts,
+        growth: growthRate,
+        growthVelocity,
+        category,
+        status: trendStatus,
+        statusType: getStatusType(trendStatus)
+      },
+      message: `${hashtag} added (in-memory fallback).`
+    });
+  } catch (error) {
+    if (error?.code === 11000) {
+      return res.status(409).json({ success: false, message: 'This hashtag already exists in MongoDB.' });
+    }
+    next(error);
+  }
+};
+
 export const updateTrendStatus = async (req, res, next) => {
   try {
     const { id } = req.params;

@@ -30,9 +30,24 @@ const postSchema = new mongoose.Schema(
       default: 0,
       min: [0, 'Shares cannot be negative']
     },
+    views: {
+      type: Number,
+      default: 0,
+      min: [0, 'Views cannot be negative']
+    },
+    postId: {
+      type: Number,
+      index: true
+    },
     platform: {
       type: String,
       default: 'Twitter / X',
+      trim: true,
+      index: true
+    },
+    dataSource: {
+      type: String,
+      default: 'csv',
       trim: true
     },
     sentiment: {
@@ -57,5 +72,6 @@ const postSchema = new mongoose.Schema(
 );
 
 postSchema.index({ hashtags: 1, sentiment: 1, createdAt: -1 });
+postSchema.index({ createdAt: -1 });
 
 export const Post = mongoose.model('Post', postSchema);

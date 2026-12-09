@@ -145,6 +145,14 @@ export const adminApiService = {
     };
   },
 
+  async getEngagement() {
+    try {
+      const res = await fetchWithAuth(`${API_BASE_URL}/engagement`);
+      if (res.ok) return await res.json();
+    } catch (e) {}
+    return [];
+  },
+
   // Users CRUD
   async getUsers() {
     try {
@@ -279,6 +287,18 @@ export const adminApiService = {
     };
   },
 
+  async createTrend(trendData) {
+    const res = await fetchWithAuth(`${API_BASE_URL}/admin/trends`, {
+      method: 'POST',
+      body: JSON.stringify(trendData)
+    });
+    const data = await res.json();
+    if (!res.ok) {
+      throw new Error(data.message || `Failed to add hashtag (${res.status})`);
+    }
+    return data;
+  },
+
   async updateTrendStatus(id, status) {
     try {
       const res = await fetchWithAuth(`${API_BASE_URL}/admin/trends/${id}/status`, {
@@ -301,6 +321,17 @@ export const adminApiService = {
   },
 
   // Model Retrain & Predictions CRUD
+  async getPredictions() {
+    try {
+      const res = await fetchWithAuth(`${API_BASE_URL}/admin/predictions`);
+      if (res.ok) return await res.json();
+    } catch (e) {}
+    return [
+      { id: 'PR-101', hashtag: '#AI', forecastDays: 7, expectedGrowth: '+32%', status: 'Increasing', confidence: 94.8 },
+      { id: 'PR-102', hashtag: '#Cricket', forecastDays: 14, expectedGrowth: '+28%', status: 'Viral', confidence: 91.5 }
+    ];
+  },
+
   async retrainModel(confidenceThreshold = 90, hashtag = '#AI') {
     try {
       const res = await fetchWithAuth(`${API_BASE_URL}/admin/predict/retrain`, {

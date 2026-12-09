@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
 import { TrendingUp, Menu, X, User, LogOut, Sparkles } from 'lucide-react';
 
-export default function Navbar({ backendOnline, user, onOpenAuth, onLogout }) {
+export default function Navbar({ user, onOpenAuth, onLogout }) {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const navItems = [
@@ -41,32 +41,15 @@ export default function Navbar({ backendOnline, user, onOpenAuth, onLogout }) {
         </nav>
 
         <div className="header-cta">
-          <div className={`live-chip ${backendOnline ? '' : 'offline'}`}>
-            <span className="live-dot" />
-            <span>{backendOnline ? 'Live Engine' : 'Demo Mode'}</span>
-          </div>
-
           {user ? (
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.35rem',
-                  fontSize: '0.84rem',
-                  fontWeight: 700,
-                  padding: '0.4rem 0.75rem',
-                  background: '#f1f5f9',
-                  borderRadius: '999px'
-                }}
-              >
+            <div className="nav-user-group">
+              <span className="nav-user-pill">
                 <User size={14} />
-                {user.name}
+                <span>{user.name}</span>
               </span>
               <button
                 type="button"
-                className="btn btn-outline"
-                style={{ padding: '0.45rem 0.85rem', fontSize: '0.82rem' }}
+                className="btn btn-outline nav-action-btn"
                 onClick={onLogout}
               >
                 <LogOut size={14} />
@@ -77,16 +60,14 @@ export default function Navbar({ backendOnline, user, onOpenAuth, onLogout }) {
             <>
               <button
                 type="button"
-                className="btn btn-outline"
-                style={{ padding: '0.5rem 0.95rem', fontSize: '0.85rem' }}
+                className="btn btn-outline nav-action-btn"
                 onClick={onOpenAuth}
               >
                 Sign In
               </button>
               <Link
                 to="/predict"
-                className="btn btn-brand"
-                style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}
+                className="btn btn-brand nav-action-btn"
               >
                 <Sparkles size={14} />
                 <span>Try Forecast</span>

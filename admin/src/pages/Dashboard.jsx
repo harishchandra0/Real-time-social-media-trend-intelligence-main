@@ -14,6 +14,15 @@ export default function Dashboard() {
     recentActivities: []
   });
   const [topTrends, setTopTrends] = useState([]);
+  const [activityChartData, setActivityChartData] = useState([
+    { day: 'Monday', posts: 1200 },
+    { day: 'Tuesday', posts: 1500 },
+    { day: 'Wednesday', posts: 1800 },
+    { day: 'Thursday', posts: 1600 },
+    { day: 'Friday', posts: 2200 },
+    { day: 'Saturday', posts: 2800 },
+    { day: 'Sunday', posts: 3200 }
+  ]);
   const [sentimentData, setSentimentData] = useState({
     totalPosts: 12540,
     positive: 8527,
@@ -36,6 +45,11 @@ export default function Dashboard() {
         setTopTrends(list.slice(0, 6));
       }
     });
+    adminApiService.getEngagement().then((eng) => {
+      if (Array.isArray(eng) && eng.length > 0) {
+        setActivityChartData(eng.map((e) => ({ day: e.date, posts: e.posts, likes: e.likes })));
+      }
+    });
   }, []);
 
   // 1. Four Statistic Cards
@@ -44,17 +58,6 @@ export default function Dashboard() {
     { title: 'Total Social Media Posts', value: (adminStats.totalPosts || sentimentData.totalPosts || 12540).toLocaleString(), icon: Database, description: 'MongoDB Atlas indexed mentions', badgeText: '+18.4%', badgeColor: 'emerald' },
     { title: 'Active Trends', value: (adminStats.activeTrends || 100000).toLocaleString(), icon: TrendingUp, description: 'Tracked ranked hashtags in DB', badgeText: 'Live', badgeColor: 'navy' },
     { title: 'Total Predictions', value: (adminStats.totalPredictions || 856).toLocaleString(), icon: Sliders, description: 'Generated AI forecast models', badgeText: '+8%', badgeColor: 'purple' }
-  ];
-
-  // 2. Social Media Activity Line Chart Data
-  const activityChartData = [
-    { day: 'Monday', posts: 1200 },
-    { day: 'Tuesday', posts: 1500 },
-    { day: 'Wednesday', posts: 1800 },
-    { day: 'Thursday', posts: 1600 },
-    { day: 'Friday', posts: 2200 },
-    { day: 'Saturday', posts: 2800 },
-    { day: 'Sunday', posts: 3200 }
   ];
 
   // 3. Recent Trending Topics Table Data (from live MongoDB / 100,000 dataset)

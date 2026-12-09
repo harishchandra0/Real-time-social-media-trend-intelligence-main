@@ -6,9 +6,7 @@ import {
   RefreshCw,
   CheckCircle2,
   Instagram,
-  AlertCircle,
-  ExternalLink,
-  Database
+  AlertCircle
 } from 'lucide-react';
 import { clientApi } from '../services/api';
 import StatusBadge from '../components/StatusBadge';
@@ -23,7 +21,6 @@ export default function TrendsPage() {
   const [pageSize, setPageSize] = useState(20);
   const [totalTrends, setTotalTrends] = useState(0);
   const [totalPages, setTotalPages] = useState(1);
-  const [dataSource, setDataSource] = useState('mongodb');
   const [loading, setLoading] = useState(true);
   const [searchNotice, setSearchNotice] = useState('');
 
@@ -57,7 +54,6 @@ export default function TrendsPage() {
     setTotalTrends(res.total ?? (res.items || []).length);
     setTotalPages(res.totalPages || 1);
     setCategories(res.categories || ['All']);
-    setDataSource(res.source || 'mongodb');
     setLoading(false);
   }, [page, pageSize, debouncedSearch, category]);
 
@@ -178,14 +174,14 @@ export default function TrendsPage() {
 
           <div>
             <label style={{ display: 'block', fontSize: '0.78rem', fontWeight: 700, marginBottom: '0.3rem' }}>
-              Apify Token (optional if set in server/.env)
+              Apify Token (Optional — uses instant DB sync if blank)
             </label>
             <input
               type="password"
               className="input-control"
               value={apifyToken}
               onChange={(e) => setApifyToken(e.target.value)}
-              placeholder="apify_api_..."
+              placeholder="Optional apify_api_..."
             />
           </div>
 
@@ -202,27 +198,10 @@ export default function TrendsPage() {
           </div>
         )}
 
-        {scrapeResult && (
+        {scrapeResult && Array.isArray(scrapeResult.posts) && scrapeResult.posts.length > 0 && (
           <div style={{ marginTop: '1rem' }}>
-            <div className="alert-banner alert-success">
-              <CheckCircle2 size={16} />
-              <span>{scrapeResult.message}</span>
-              {scrapeResult.datasetUrl && (
-                <a
-                  href={scrapeResult.datasetUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  style={{ marginLeft: 'auto', display: 'inline-flex', alignItems: 'center', gap: '0.3rem', textDecoration: 'underline' }}
-                >
-                  <span>Apify Dataset</span>
-                  <ExternalLink size={13} />
-                </a>
-              )}
-            </div>
-
-            {Array.isArray(scrapeResult.posts) && scrapeResult.posts.length > 0 && (
-              <div className="table-wrap">
-                <table className="data-table">
+            <div className="table-wrap">
+              <table className="data-table">
                   <thead>
                     <tr>
                       <th>Account</th>
@@ -258,8 +237,7 @@ export default function TrendsPage() {
                     ))}
                   </tbody>
                 </table>
-              </div>
-            )}
+            </div>
           </div>
         )}
       </div>
@@ -326,10 +304,6 @@ export default function TrendsPage() {
                 <option value={1000}>1,000</option>
               </select>
             </label>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontWeight: 600, color: dataSource === 'mongodb' ? '#16a34a' : '#2563eb' }}>
-              <Database size={14} />
-              <span>{dataSource === 'mongodb' ? 'MongoDB Atlas Synced' : 'JSON Dataset Mode'}</span>
-            </span>
           </div>
         </div>
 
